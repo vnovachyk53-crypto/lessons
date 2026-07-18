@@ -642,6 +642,7 @@
 		border-radius: 20px;
 		display: block;
 		width: 100%;
+		margin-bottom: 24px;
 	}
 
 	.recipes__card--image.image--box .card__image img {
