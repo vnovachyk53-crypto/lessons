@@ -451,6 +451,9 @@
 	}
 
 	@media (width < 365px){
+		.hero__container{
+			padding-inline: 0;
+		}
 		.hero__title {
 			font-size: 2.5rem;
 		}
@@ -925,6 +928,7 @@
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: space-between;
+		margin-bottom: 100px;
 	}
 
 	.card__top {
@@ -1066,6 +1070,40 @@
 	}
 	.date-of-post {
 		font-size: 0.5rem;
+	}
+
+	.inst-button a{
+		padding: 20px 30px;
+		max-width: 230px;
+		width: 100%;
+		transition: all 0.3s ease;
+		color: #fff;
+		font-weight: 600;
+		font-size: 0.875rem;
+		background-color: #000;
+		border-radius: 16px;
+		display: flex;
+		align-items: center;
+		gap: 17px;
+	}
+
+	.inst-button a::after{
+		content: "";
+		background-image: url(../img/icons/white-inst.png);
+		width: 23px;
+		height: 23px;
+		background-repeat: no-repeat;
+	}
+
+	.inst-button a:hover{
+		background-color: #fff;
+		color: #000;
+		outline: 1px solid #000;
+	}
+
+	.inst-button a:hover::after {
+		content: "";
+		background-image: url(../img/icons/inst.svg);
 	}
 
 	@media (width < 1232px) {
