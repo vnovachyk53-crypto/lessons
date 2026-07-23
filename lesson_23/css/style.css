@@ -1,0 +1,55 @@
+@import url(reset.css);
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; 
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #234656;
+}
+
+section {
+    margin-block: 20px; 
+    padding: 20px;      
+    background-color: #023000; 
+    border-radius: 8px; 
+}
+section h2 {
+    font-size: 25px;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+section div {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+
+img {
+    max-width: 100%;
+    width: 510px;
+    height: auto;
+    border-radius: 4px; 
+}
+
+p {
+    margin-block: 10px;
+    font-size: 20px;
+    color: #a3e2c9; 
+    text-align: center;
+    line-height: 1.5;
+}
