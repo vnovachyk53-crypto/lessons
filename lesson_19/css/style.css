@@ -448,14 +448,17 @@
 		.hero-like{
 			display: none;
 		}
+		.hero-recipes{
+			padding: 10px;
+		}
+		.hero__title{
+			font-size: 2.5rem;
+		}
 	}
 
 	@media (width < 365px){
 		.hero__container{
 			padding-inline: 0;
-		}
-		.hero__title {
-			font-size: 2.5rem;
 		}
 		.hero__subtitle{
 			margin-bottom: 10px;
@@ -571,7 +574,7 @@
 	@media (width < 930px) {
 		.categories-items{
 			justify-content: center;
-			gap: 10px;
+			gap: 20px;
 		}
 	}
 
@@ -1111,3 +1114,138 @@
 			justify-content: center;
 		}
 	}
+
+
+:root {
+  --text-primary: #000000;      
+  --text-muted: rgba(0, 0, 0, 0.6); 
+  --border-color: rgba(0, 0, 0, 0.1);/* Колір тонкої лінії розділювача */
+
+  --font-main: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.footer {
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  padding: 60px 20px 48px;
+}
+
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  padding-bottom: 48px;
+}
+
+.footer__logo {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+
+.footer__description {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--text-muted);
+}
+
+.footer__menu {
+  display: flex;
+  list-style: none;
+  gap: 60px; 
+}
+
+.footer__link {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer__link:hover {
+  color: var(--accent-color);
+}
+
+.footer__divider {
+  border: none;
+  border-top: 1px solid var(--border-color);
+  margin: 0;
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 48px;
+  gap: 20px;
+}
+
+.footer__spacer,
+.footer__socials {
+  flex: 1;
+}
+
+.footer__copyright {
+  font-size: 18px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.footer__webflow {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.footer__webflow:hover {
+  text-decoration: underline;
+}
+
+.footer__socials {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer__social-link {
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer__social-link:hover {
+  color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .footer__top,
+  .footer__bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer__menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .footer__spacer {
+    display: none;
+  }
+
+  .footer__socials {
+    justify-content: center;
+  }
+}
